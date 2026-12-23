@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 285" role="img" aria-labelledby="title desc">
+<title id="title">Marco Melo | Support Engineering, AI Automation and SaaS Integrations</title>
+<desc id="desc">A dark blue banner with mint accents and an evidence, diagnosis, verification flow.</desc>
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#101d30"/><stop offset="1" stop-color="#142b40"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b5c7de" stroke-opacity=".055" stroke-width="1"/></pattern></defs>
+<rect width="1200" height="285" rx="18" fill="url(#bg)"/><rect width="1200" height="285" rx="18" fill="url(#grid)"/>
+<rect x="49" y="49" width="5" height="185" rx="2.5" fill="#59e2c2"/>
+<text x="76" y="66" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3.5" fill="#59e2c2">TECHNICAL PORTFOLIO</text>
+<text x="73" y="132" font-family="Arial, sans-serif" font-size="59" font-weight="700" fill="#f3f7ff">Marco Melo</text>
+<text x="77" y="171" font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#e0eaff">Support Engineering · AI Automation · SaaS Integrations</text>
+<text x="77" y="213" font-family="Arial, sans-serif" font-size="18" fill="#b5c7de">Evidence-driven diagnosis. Reliable systems. Practical AI.</text>
+<g transform="translate(880 59)"><rect x="0" y="0" width="253" height="170" rx="12" fill="#0b1726" stroke="#344a61"/><path d="M30 41V130" stroke="#59e2c2" stroke-opacity=".55" stroke-width="2"/>
+<g font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#e0eaff"><circle cx="30" cy="39" r="7" fill="#59e2c2"/><text x="49" y="44">01 / Evidence</text><circle cx="30" cy="85" r="7" fill="#59e2c2"/><text x="49" y="90">02 / Diagnosis</text><circle cx="30" cy="131" r="7" fill="#59e2c2"/><text x="49" y="136">03 / Verification</text></g></g>
+</svg>
