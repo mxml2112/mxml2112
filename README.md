@@ -10,7 +10,7 @@ The repositories below show how I work. Every system, company, person and ticket
 | --- | --- |
 | [support-casebook](https://github.com/mxml2112/support-casebook) | Support investigations you can run: a small system with a defect, its logs, the tests that isolate the cause and the reply to the client. |
 | [integration-triage-lab](https://github.com/mxml2112/integration-triage-lab) | Evidence-first triage of API and catalog integrations: transport errors separated from data drift, and a validated handoff for AI-drafted escalations. |
-| [support-ops-board](https://github.com/mxml2112/support-ops-board) | A local board that answers "which tickets are my turn right now?" with explainable rules, SLA clocks and detection of misfiled tickets. |
+| [support-ops-board](https://github.com/mxml2112/support-ops-board) | A local board that answers "which tickets are my turn right now?" with explainable rules, SLA clocks and detection of misfiled tickets. [Live demo](https://mxml2112.github.io/support-ops-board/). |
 | [support-kpi-report-studio](https://github.com/mxml2112/support-kpi-report-studio) | A helpdesk CSV export turned into KPIs, rule-based insights and an editable PowerPoint deck in one command. |
 
 ## Customer data and onboarding
@@ -18,7 +18,7 @@ The repositories below show how I work. Every system, company, person and ticket
 | Repository | What it shows |
 | --- | --- |
 | [hierarchy-load-toolkit](https://github.com/mxml2112/hierarchy-load-toolkit) | A pre-flight linter and batch planner for bulk-loading an organisational hierarchy: lint, plan, verify, promote. |
-| [user-list-matcher](https://github.com/mxml2112/user-list-matcher) | Matching messy lists of people against a user directory, with precision first, explainable scores and measured precision and recall. |
+| [user-list-matcher](https://github.com/mxml2112/user-list-matcher) | Matching messy lists of people against a user directory, with precision first, explainable scores and measured precision and recall. [Live review page](https://mxml2112.github.io/user-list-matcher/). |
 
 ## Working with AI agents
 
