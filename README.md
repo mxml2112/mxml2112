@@ -26,6 +26,8 @@ Explore these in your browser:
 - **[Incident Paging Drill](https://mxml2112.github.io/incident-paging-drill-kit/)** — sample scored incident drill, paging policy and operational readiness. [Source](https://github.com/mxml2112/incident-paging-drill-kit)
 - **[User List Matcher](https://mxml2112.github.io/user-list-matcher/)** — review fuzzy identity matches with transparent scoring and precision metrics. [Source](https://github.com/mxml2112/user-list-matcher)
 - **[Map Overlay Pipeline](https://mxml2112.github.io/map-overlay-pipeline/)** — web map viewer, georeferencing and tile validation. [Source](https://github.com/mxml2112/map-overlay-pipeline)
+- **[Helpdesk Inbox Extension](https://mxml2112.github.io/helpdesk-inbox-extension/)** — Manifest V3 browser extension that marks whose turn each conversation is, on a mock helpdesk. [Source](https://github.com/mxml2112/helpdesk-inbox-extension)
+- **[Localization QA Linter](https://mxml2112.github.io/localization-qa-linter/)** — sample report of translation checks: placeholders, tags, length, glossary and language. [Source](https://github.com/mxml2112/localization-qa-linter)
 
 ### Additional engineering projects
 
@@ -34,7 +36,7 @@ Explore these in your browser:
 | [Hierarchy Load Toolkit](https://github.com/mxml2112/hierarchy-load-toolkit) | Pre-flight validation and batch planning for bulk-loading organisational hierarchies: lint, plan, verify, promote. |
 | [Support KPI Report Studio](https://github.com/mxml2112/support-kpi-report-studio) | Helpdesk CSV exports transformed into KPIs, rule-based insights and an editable PowerPoint deck. |
 
-All nine projects are independent, runnable demonstrations inspired by real engineering problems. All systems, companies, people and tickets used in them are fictional; they contain no employer or customer implementations.
+All eleven projects are independent, runnable demonstrations inspired by real engineering problems. All systems, companies, people and tickets used in them are fictional; they contain no employer or customer implementations.
 
 ## Technical toolkit
 
