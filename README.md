@@ -12,6 +12,7 @@ The repositories below show how I work. Every system, company, person and ticket
 | [integration-triage-lab](https://github.com/mxml2112/integration-triage-lab) | Evidence-first triage of API and catalog integrations: transport errors separated from data drift, and a validated handoff for AI-drafted escalations. |
 | [support-ops-board](https://github.com/mxml2112/support-ops-board) | A local board that answers "which tickets are my turn right now?" with explainable rules, SLA clocks and detection of misfiled tickets. [Live demo](https://mxml2112.github.io/support-ops-board/). |
 | [support-kpi-report-studio](https://github.com/mxml2112/support-kpi-report-studio) | A helpdesk CSV export turned into KPIs, rule-based insights and an editable PowerPoint deck in one command. |
+| [incident-paging-drill-kit](https://github.com/mxml2112/incident-paging-drill-kit) | Major-incident paging made rehearsable: severity criteria as data, readiness checks, on-call policy simulation and scored drills. [Sample drill report](https://mxml2112.github.io/incident-paging-drill-kit/). |
 
 ## Customer data and onboarding
 
@@ -19,6 +20,12 @@ The repositories below show how I work. Every system, company, person and ticket
 | --- | --- |
 | [hierarchy-load-toolkit](https://github.com/mxml2112/hierarchy-load-toolkit) | A pre-flight linter and batch planner for bulk-loading an organisational hierarchy: lint, plan, verify, promote. |
 | [user-list-matcher](https://github.com/mxml2112/user-list-matcher) | Matching messy lists of people against a user directory, with precision first, explainable scores and measured precision and recall. [Live review page](https://mxml2112.github.io/user-list-matcher/). |
+
+## Maps and geodata
+
+| Repository | What it shows |
+| --- | --- |
+| [map-overlay-pipeline](https://github.com/mxml2112/map-overlay-pipeline) | A georeferenced site plan turned into map tiles: Web Mercator maths, MBTiles packaging, validation and a web viewer. [Live demo](https://mxml2112.github.io/map-overlay-pipeline/). |
 
 ## Working with AI agents
 
