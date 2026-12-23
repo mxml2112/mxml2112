@@ -1,48 +1,52 @@
+![Marco Melo: Support Engineering, AI Automation and SaaS Integrations](./profile-banner.svg)
+
 # Marco Melo
 
-**Technical Support Engineering · AI Automation · SaaS Integrations**
+**Technical Support Engineering | AI Automation | Integration Engineering**
 
-I combine customer-facing engineering, software development and mathematics to solve complex technical problems and build reliable tools. My background includes leading international support teams, troubleshooting enterprise SaaS integrations, mentoring engineers and turning recurring operational problems into reusable workflows.
+I build tools that make complex technical problems easier to diagnose, explain and prevent. My background combines enterprise SaaS support, international team leadership, software development and mathematics. I apply AI where it can make operations more reliable, with verifiable results and clear safety boundaries.
 
-I am especially interested in applying AI to technical support and engineering: agents that work with real evidence, respect operational constraints and can be evaluated rather than simply trusted. I am currently pursuing postgraduate studies in AI for Developers.
-
-## Technical toolkit
-
-| Area | Skills & technologies |
-| --- | --- |
-| **AI engineering** | OpenAI and Anthropic APIs, LLM agents, Model Context Protocol (MCP), reusable agent skills, multi-agent workflows, RAG, prompt and context engineering, token budgeting, evaluation harnesses and human-in-the-loop guardrails |
-| **Support & integrations** | B2B SaaS, REST APIs, HTTP, JSON, Postman, Swagger, SSO and access control, incident triage, root cause analysis, SQL, data reconciliation and SLA management |
-| **Software & data** | Python, SQL, PostgreSQL, pgvector, data analysis, validation, debugging, automated regression testing and API integration |
-| **Infrastructure & reliability** | Linux, Docker, VPS architecture, CI/CD, Git and GitHub Actions, deployment workflows, layered security, observability and release validation |
-| **Leadership & enablement** | Technical team leadership, customer communication, knowledge management, training and mentoring, translating complex findings into clear decisions |
+[Featured projects](#featured-projects) · [Interactive demos](#interactive-demos) · [Technical toolkit](#technical-toolkit) · [Engineering principles](#engineering-principles)
 
 ## Featured projects
 
-The repositories below are independent, runnable demonstrations inspired by real engineering problems. All systems, companies, people and tickets used in them are fictional; they contain no employer or customer implementations.
+Three places to start, depending on what you want to explore:
 
-### AI workflows and support engineering
+| Project | Demonstrated capabilities |
+| --- | --- |
+| **[Integration Triage Lab](https://github.com/mxml2112/integration-triage-lab)** | API diagnostics, catalog reconciliation, evidence-linked reports and validated AI escalation handoffs. |
+| **[Agent Skills Support Playbook](https://github.com/mxml2112/agent-skills-support-playbook)** | Reusable agent workflows, evidence standards, deterministic checks, read-only defaults and human approval boundaries. |
+| **[Support Casebook](https://github.com/mxml2112/support-casebook)** | Reproducible technical support investigations: isolate a failure using logs and tests, explain the cause and communicate a safe next step. |
+
+## Interactive demos
+
+Explore these in your browser:
+
+- **[Support Ops Board](https://mxml2112.github.io/support-ops-board/)** — explainable ticket prioritisation and SLA tracking. [Source](https://github.com/mxml2112/support-ops-board)
+- **[Incident Paging Drill](https://mxml2112.github.io/incident-paging-drill-kit/)** — sample scored incident drill, paging policy and operational readiness. [Source](https://github.com/mxml2112/incident-paging-drill-kit)
+- **[User List Matcher](https://mxml2112.github.io/user-list-matcher/)** — review fuzzy identity matches with transparent scoring and precision metrics. [Source](https://github.com/mxml2112/user-list-matcher)
+- **[Map Overlay Pipeline](https://mxml2112.github.io/map-overlay-pipeline/)** — web map viewer, georeferencing and tile validation. [Source](https://github.com/mxml2112/map-overlay-pipeline)
+
+### Additional engineering projects
 
 | Repository | What it shows |
 | --- | --- |
-| [agent-skills-support-playbook](https://github.com/mxml2112/agent-skills-support-playbook) | Agent skills for support work with explicit guardrails: read-only by default, drafts instead of sends, deterministic checks, and a human for every outward-facing action. |
-| [integration-triage-lab](https://github.com/mxml2112/integration-triage-lab) | Evidence-first triage of API and catalog integrations: transport errors separated from data drift, and a validated handoff for AI-drafted escalations. |
-| [support-casebook](https://github.com/mxml2112/support-casebook) | Reproducible support investigations: a small system with a defect, its logs, tests that isolate the cause and a reply to the customer. |
-| [support-ops-board](https://github.com/mxml2112/support-ops-board) | A local board that answers "which tickets are my turn right now?" with explainable rules, SLA clocks and detection of misfiled tickets. [Live demo](https://mxml2112.github.io/support-ops-board/). |
-| [incident-paging-drill-kit](https://github.com/mxml2112/incident-paging-drill-kit) | Major-incident paging made rehearsable: severity criteria as data, readiness checks, on-call policy simulation and scored drills. [Sample drill report](https://mxml2112.github.io/incident-paging-drill-kit/). |
-| [support-kpi-report-studio](https://github.com/mxml2112/support-kpi-report-studio) | A helpdesk CSV export turned into KPIs, rule-based insights and an editable PowerPoint deck in one command. |
+| [Hierarchy Load Toolkit](https://github.com/mxml2112/hierarchy-load-toolkit) | Pre-flight validation and batch planning for bulk-loading organisational hierarchies: lint, plan, verify, promote. |
+| [Support KPI Report Studio](https://github.com/mxml2112/support-kpi-report-studio) | Helpdesk CSV exports transformed into KPIs, rule-based insights and an editable PowerPoint deck. |
 
-### Customer data and onboarding
+All nine projects are independent, runnable demonstrations inspired by real engineering problems. All systems, companies, people and tickets used in them are fictional; they contain no employer or customer implementations.
 
-| Repository | What it shows |
+## Technical toolkit
+
+| Area | Skills and technologies |
 | --- | --- |
-| [hierarchy-load-toolkit](https://github.com/mxml2112/hierarchy-load-toolkit) | A pre-flight linter and batch planner for bulk-loading an organisational hierarchy: lint, plan, verify, promote. |
-| [user-list-matcher](https://github.com/mxml2112/user-list-matcher) | Matching messy lists of people against a user directory, with precision first, explainable scores and measured precision and recall. [Live review page](https://mxml2112.github.io/user-list-matcher/). |
+| **AI engineering** | OpenAI and Anthropic APIs, Claude Code and Codex, LLM agents, Model Context Protocol (MCP), reusable agent skills, multi-agent workflows, RAG, prompt and context engineering, token budgeting, evaluation harnesses, human-in-the-loop guardrails |
+| **Support & integrations** | Enterprise B2B SaaS, REST APIs, HTTP, JSON, Postman, Swagger, SSO and access control, incident triage, root cause analysis, data reconciliation, SLA management, Jira, Intercom and Confluence |
+| **Software & data** | Python, SQL, PostgreSQL, pgvector, data analysis, validation, debugging, automated regression testing, API integration |
+| **Infrastructure & reliability** | Linux, Docker, VPS architecture, CI/CD, Git, GitHub Actions, deployment workflows, layered security, observability, Datadog and release validation |
+| **Leadership & enablement** | Technical team leadership, customer communication, documentation, knowledge management, training and mentoring; translating complex findings into clear decisions |
 
-### Maps and geodata
-
-| Repository | What it shows |
-| --- | --- |
-| [map-overlay-pipeline](https://github.com/mxml2112/map-overlay-pipeline) | A georeferenced site plan turned into map tiles: Web Mercator maths, MBTiles packaging, validation and a web viewer. [Live demo](https://mxml2112.github.io/map-overlay-pipeline/). |
+**Continuous learning:** postgraduate specialization in AI for Developers (in progress); background in mathematics, teaching and data science.
 
 ## Engineering principles
 
