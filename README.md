@@ -10,12 +10,13 @@ I build tools that make complex technical problems easier to diagnose, explain a
 
 ## Featured projects
 
-Three places to start, depending on what you want to explore:
+Four places to start, depending on what you want to explore:
 
 | Project | Demonstrated capabilities |
 | --- | --- |
 | **[Integration Triage Lab](https://github.com/mxml2112/integration-triage-lab)** | API diagnostics, catalog reconciliation, evidence-linked reports and validated AI escalation handoffs. |
 | **[Agent Skills Support Playbook](https://github.com/mxml2112/agent-skills-support-playbook)** | Reusable agent workflows, evidence standards, deterministic checks, read-only defaults and human approval boundaries. |
+| **[Support Reply Evals](https://github.com/mxml2112/support-reply-evals)** | LLM evaluation for support: written criteria, 120 human ratings and an AI evaluator compared with them, with false alarms and limits reported. |
 | **[Support Casebook](https://github.com/mxml2112/support-casebook)** | Reproducible technical support investigations: isolate a failure using logs and tests, explain the cause and communicate a safe next step. |
 
 ## Interactive demos
@@ -35,7 +36,7 @@ Explore these in your browser:
 | [Hierarchy Load Toolkit](https://github.com/mxml2112/hierarchy-load-toolkit) | Pre-flight validation and batch planning for bulk-loading organisational hierarchies: lint, plan, verify, promote. |
 | [Support KPI Report Studio](https://github.com/mxml2112/support-kpi-report-studio) | Helpdesk CSV exports transformed into KPIs, rule-based insights and an editable PowerPoint deck. |
 
-All ten projects are independent, runnable demonstrations inspired by real engineering problems. All systems, companies, people and tickets used in them are fictional; they contain no employer or customer implementations.
+All eleven projects are independent, runnable demonstrations inspired by real engineering problems. All systems, companies, people and tickets used in them are fictional; they contain no employer or customer implementations.
 
 ## Technical toolkit
 
